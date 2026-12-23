@@ -1,0 +1,11 @@
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Chroma persistent storage (if you ever add persist_directory)
+chroma/
+
+# IDE
+.vscode/
+.idea/   
